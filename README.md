@@ -1,29 +1,68 @@
-# 👋 Hi, I’m Basant Saini, an aspiring Full Stack Developer from Jaipur!
+# 👋 Hi, I’m Basant Saini – Aspiring Full Stack Developer (MERN)
 
-### 🔭 About Me
+---
 
-- 👀 I'm intensely focused on **Full Stack Development**, with a current emphasis on the **MERN stack** (MongoDB, Express.js, React, Node.js).
-- 🌱 Deepening my knowledge in **JavaScript (ES6+)** fundamentals and building robust user interfaces with **React.js**.
-- 🤝 **Open to Collaboration** on MERN stack projects, especially starting a new **Indian video platform** prototype.
-- 📚 Currently defining my **Learning Roadmap** to include advanced Node.js, Redux for state management, and cloud deployment basics (Azure/Netlify).
+### 📍 About Me: Focus & Goals
+
+- 👀 My core focus is on **Full Stack Development**, with a current emphasis on the **MERN stack** (MongoDB, Express.js, React, Node.js).
+- 🌱 I am dedicated to mastering **JavaScript (ES6+)** fundamentals and building robust, scalable user interfaces with **React.js**.
+- 📚 My structured roadmap includes achieving proficiency in **React/Redux** for state management, developing robust backends using **Node.js/Express.js**, and integrating persistent data storage with **MongoDB**.
+- 💡 **Goal:** To successfully transition my decade of professional experience into a fulfilling career building high-quality, client-centric web applications.
+
+---
+
+### 💻 Coding & Learning Focus
+
+My commitment to continuous learning demonstrates dedication and active skill improvement:
+
+- **Advanced Topics:** I am currently mastering **React Hooks** and advanced state management with **Redux**. My backend focus is on building secure **RESTful APIs** with Node.js/Express.js and optimizing data models using MongoDB (Mongoose).
+- **Problem Solving (DSA):** I actively hone my skills by solving **300+ problems** on LeetCode and consistently completing challenges on HackerRank and CodeWars to strengthen my Data Structures & Algorithms (DSA) and overall problem-solving abilities.
+- **Future Scope:** I am exploring **Cloud Deployment** basics (Netlify/Vercel) and planning to integrate **TypeScript** for safer, more scalable code development.
+
+---
+
+### 🤝 Collaboration & Code Standards
+
+I am actively seeking opportunities to contribute to open-source projects or join collaborative teams. I ensure professionalism and high standards in my workflow:
+
+| Standard | Description |
+| :--- | :--- |
+| **Agile Methodology** | Proficient in working within **Agile/Scrum** environments, utilizing tools like JIRA or Trello for task management. |
+| **Version Control** | Strong grasp of **Git workflows** (branching, merging, and pull requests) for seamless team collaboration. |
+| **Code Quality** | Committed to writing **clean, well-documented, and modular code**, adhering to ESLint and modern coding standards. |
+| **Target Project** | Particularly interested in collaborating on MERN stack projects, with a strong commitment to starting the **Indian Video Platform** prototype. |
+
+<br/>
+
+### 🎯 Key Skills from Professional Experience
+**(Leveraging a decade of non-coding professional experience to offer more than just code)**
+
+| Skill Focus | Value Proposition |
+| :--- | :--- |
+| **Problem-Solving** | Proven ability to troubleshoot complex issues and design effective, scalable solutions. |
+| **Client-Centric Mindset** | Focus on building applications that truly meet user needs and business goals. |
+| **Time Management** | Disciplined approach to meeting deadlines and managing multiple project tasks efficiently. |
 
 ---
 
 ## 🚀 Featured Projects
 
-Showcase your best 1-3 projects here. They are the strongest evidence of your skills.
+My projects demonstrate my practical skills and growing proficiency across the MERN stack:
 
 | Project Name | Technologies | Description |
 | :--- | :--- | :--- |
-| **Video Platform UI Prototype** | `React` / `Tailwind CSS` / `Redux` | A modern front-end prototype for the Indian video platform, focusing on responsive design and user experience. |
-| **Basic Task Manager** | `HTML5` / `CSS3` / `Vanilla JavaScript` | A foundational project to practice DOM manipulation and local storage management without external libraries. |
-| **(Coming Soon)** | `Node.js` / `Express.js` / `MongoDB` | A full-stack e-commerce or blogging application to solidify backend concepts. |
+| **Full Stack E-commerce Clone** | `React` / `Node.js` / `Express.js` / `MongoDB` | Full MERN Stack: Focus on **JWT Authentication**, State Management (Redux/Context), and complex **CRUD operations**. |
+| **Video Platform UI Prototype** | `React` / `Tailwind CSS` / `Redux` | A modern front-end prototype for the Indian video platform, focusing on **responsive design** and optimal user experience. |
+| **Vanilla JS Weather App** | `JavaScript` / `Tailwind CSS` / `OpenWeatherMap API` | Mastery of **Asynchronous JavaScript** (Fetch/Promises), **API Integration**, and managing Local Storage for recent searches. |
+| **Personal Portfolio Website** | `HTML5` / `CSS3` / `Vanilla JavaScript` | Demonstrates proficiency in core front-end principles, **Responsive Design**, and includes a functional **Theme Toggle**. |
+| **Basic Task Manager** | `HTML5` / `CSS3` / `Vanilla JavaScript` | A foundational project to practice **DOM manipulation** and local storage management without external libraries. |
+| **(Coming Soon)** | `Node.js` / `Express.js` / `MongoDB` | A full-stack e-commerce or blogging application to solidify backend concepts and deployment. |
 
 ---
 
 ## 🛠️ Tech Stack & Skills
 
-A clear and categorized list provides a better overview of your competencies than a single, long image.
+A clear and categorized list provides a comprehensive overview of my competencies.
 
 | Category | Technologies |
 | :--- | :--- |
@@ -40,8 +79,8 @@ A clear and categorized list provides a better overview of your competencies tha
 Keeping the most insightful widgets for a clean look.
 
 <p align="center">
-    <img src="https://streak-stats.demolab.com?user=Basant1Saini&theme=tokyonight-duo&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" height="150" style="margin-right: 15px;"/>
-    <img src="https://github-readme-stats.vercel.app/api?username=Basant1Saini&show_icons=true&theme=dark&hide_title=true&layout=compact" alt="Anurag's GitHub stats" height="150"/>
+    <img src="https://streak-stats.demolab.com?user=Basant1Saini&theme=tokyonight-duo&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" height="150" style="margin-right: 15px;"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=Basant1Saini&show_icons=true&theme=dark&hide_title=true&layout=compact" alt="Anurag's GitHub stats" height="150"/>
 </p>
 
 ---
@@ -50,9 +89,9 @@ Keeping the most insightful widgets for a clean look.
 
 Professional badges for clear communication.
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basan357@gmail.com) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/basant-saini-9b9a3276) 
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basan357@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/basant-saini-9b9a3276) 
 <br/>
 <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=Basant1Saini&style=flat-square&color=blue" alt="Profile views"/>
+    <img src="https://komarev.com/ghpvc/?username=Basant1Saini&style=flat-square&color=blue" alt="Profile views"/>
 </p>
