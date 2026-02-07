@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;300%2B+LeetCode+Problems+Solved;Building+Scalable+Web+Apps)](https://git.io/typing-svg)
 
-**📍 Jaipur, India** | **💼 Aspiring Full Stack Developer** | **🎯 MERN Stack Specialist**
+**📍 Jaipur, India** | **💼 Full Stack Developer** | **🎯 MERN Stack Specialist**
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basan357@gmail.com) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/basant-saini-9b9a3276)
@@ -28,7 +28,6 @@ const basant = {
     role: "Full Stack Developer (MERN)",
     experience: "10+ years professional background",
     currentFocus: ["React.js", "Node.js", "MongoDB", "Express.js"],
-    learning: ["Redux", "TypeScript", "Cloud Deployment"],
     problemsSolved: "300+ on LeetCode",
     passion: "Building scalable, user-centric web applications",
     
@@ -90,8 +89,6 @@ const basant = {
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
-
----
 
 ---
 
@@ -569,6 +566,10 @@ const basant = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Basant1Saini&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
 </div>
 
+<div align="center">
+  <img src="https://github.com/Basant1Saini/Basant1Saini/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</div>
+
 ---
 
 ## 📈 Skill Progress
@@ -715,8 +716,12 @@ Disciplined approach to deadlines with experience managing multiple priorities e
 
 ## 📈 Coding Activity
 
+<div align="center">
+
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
+
+</div>
 
 <div align="center">
 
