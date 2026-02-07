@@ -145,11 +145,11 @@ const basant = {
 
 ## 🏆 Featured Projects
 
-> **Click on any project card to view the repository**
+> **Top 6 Active Projects with Real-time Progress Tracking**
 
 <div align="center">
 
-### 🚀 Top 6 Active Projects
+### 🚀 Active Development
 
 </div>
 
@@ -157,12 +157,9 @@ const basant = {
 <tr>
 <td width="50%">
 
-<a href="https://github.com/Basant1Saini/ask-me-anything">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Basant1Saini&repo=ask-me-anything&theme=tokyonight&hide_border=true" alt="Ask Me Anything" width="100%"/>
-</a>
-
-**💬 Ask Me Anything (Q&A Platform)**  
+### 💬 Ask Me Anything (Q&A Platform)
 ![Progress](https://img.shields.io/badge/Progress-95%25-success?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
 ```
 ████████████████████░ 95%
 ```
@@ -178,15 +175,14 @@ const basant = {
 
 **Remaining:** Real-time notifications optimization
 
+[View Code](https://github.com/Basant1Saini/ask-me-anything) • [Live Demo](#)
+
 </td>
 <td width="50%">
 
-<a href="https://github.com/Basant1Saini/indian-video-platform">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Basant1Saini&repo=indian-video-platform&theme=tokyonight&hide_border=true" alt="Indian Video Platform" width="100%"/>
-</a>
-
-**🎥 Indian Video Platform**  
+### 🎥 Indian Video Platform
 ![Progress](https://img.shields.io/badge/Progress-85%25-yellow?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
 ```
 █████████████████░░░ 85%
 ```
@@ -201,17 +197,16 @@ const basant = {
 
 **Remaining:** Video optimization, Analytics dashboard
 
+[View Code](https://github.com/Basant1Saini/indian-video-platform) • [Live Demo](#)
+
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-<a href="https://github.com/Basant1Saini/ecommerce-platform">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Basant1Saini&repo=ecommerce-platform&theme=tokyonight&hide_border=true" alt="E-commerce Platform" width="100%"/>
-</a>
-
-**🛒 Full Stack E-commerce Platform**  
+### 🛒 Full Stack E-commerce Platform
 ![Progress](https://img.shields.io/badge/Progress-90%25-success?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
 ```
 ██████████████████░░ 90%
 ```
@@ -226,6 +221,80 @@ const basant = {
 - ✅ Admin Dashboard
 
 **Remaining:** Order tracking, Email notifications
+
+[View Code](https://github.com/Basant1Saini/ecommerce-platform) • [Live Demo](#)
+
+</td>
+<td width="50%">
+
+### 🌤️ Weather Forecast App
+![Progress](https://img.shields.io/badge/Progress-100%25-brightgreen?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Completed-blue?style=flat-square)
+```
+████████████████████ 100%
+```
+**Tech:** JavaScript • Tailwind • OpenWeather API
+
+**Completed:**
+- ✅ Async JavaScript (Fetch/Promises)
+- ✅ 7-Day Weather Forecast
+- ✅ Geolocation Support
+- ✅ Local Storage Integration
+- ✅ Clean UI/UX Design
+- ✅ Error Handling
+
+**Status:** 🎉 Fully deployed and functional
+
+[View Code](https://github.com/Basant1Saini/weather-forecast-app) • [Live Demo](#)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📋 Task Management App
+![Progress](https://img.shields.io/badge/Progress-80%25-yellow?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
+```
+████████████████░░░░ 80%
+```
+**Tech:** React • Node.js • MongoDB
+
+**Completed:**
+- ✅ Drag & Drop Interface
+- ✅ Real-time Updates
+- ✅ Priority & Deadline Management
+- ✅ CRUD Operations
+
+**Remaining:** Team collaboration, Real-time sync
+
+[View Code](https://github.com/Basant1Saini/task-management-app) • [Live Demo](#)
+
+</td>
+<td width="50%">
+
+### 💼 Personal Portfolio Website
+![Progress](https://img.shields.io/badge/Progress-100%25-brightgreen?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Completed-blue?style=flat-square)
+```
+████████████████████ 100%
+```
+**Tech:** React • Tailwind CSS • Framer Motion
+
+**Completed:**
+- ✅ Fully Responsive Design
+- ✅ Dark/Light Theme Toggle
+- ✅ Smooth Animations
+- ✅ Contact Form Integration
+- ✅ SEO Optimized
+
+**Status:** 🎉 Live and deployed
+
+[View Code](https://github.com/Basant1Saini/portfolio-website) • [Live Demo](#)
+
+</td>
+</tr>
+</table>der tracking, Email notifications
 
 </td>
 <td width="50%">
