@@ -300,7 +300,7 @@ const basant = {
 <td width="50%">
 
 <a href="https://github.com/Basant1Saini/weather-forecast-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Basant1Saini&repo=weather-forecast-app&theme=tokyonight&hide_border=true" alt="Weather App" width="100%"/>
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=Basant1Saini&repo=weather-forecast-app&theme=tokyonight&hide_border=true" alt="Weather App" width="100%"/>
 </a>
 
 **🌤️ Weather Forecast App**  
@@ -326,7 +326,7 @@ const basant = {
 <td width="50%">
 
 <a href="https://github.com/Basant1Saini/task-management-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Basant1Saini&repo=task-management-app&theme=tokyonight&hide_border=true" alt="Task Manager" width="100%"/>
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=Basant1Saini&repo=task-management-app&theme=tokyonight&hide_border=true" alt="Task Manager" width="100%"/>
 </a>
 
 **📋 Task Management App**  
@@ -348,7 +348,7 @@ const basant = {
 <td width="50%">
 
 <a href="https://github.com/Basant1Saini/portfolio-website">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Basant1Saini&repo=portfolio-website&theme=tokyonight&hide_border=true" alt="Portfolio" width="100%"/>
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=Basant1Saini&repo=portfolio-website&theme=tokyonight&hide_border=true" alt="Portfolio" width="100%"/>
 </a>
 
 **💼 Personal Portfolio Website**  
@@ -623,8 +623,8 @@ const basant = {
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Basant1Saini&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Basant1Saini&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.shion.dev/api?username=Basant1Saini&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Basant1Saini&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
 </div>
 
 <div align="center">
